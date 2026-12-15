@@ -46,7 +46,8 @@ Food takes about 57% of household spending in Kazakhstan (BNS, 2025) against 10â
 - **O1.** Reduce the cost of a socially significant food basket for pool participants by at least 15% against the average district retail price.
 - **O2.** A new user creates or joins a pool in no more than 3 minutes.
 - **O3.** 100% correct share and total calculations in all test scenarios.
-- **O4.** Bilingual interface (Kazakh and Russian) for all implemented screens.
+- **O4.** Bilingual interface (Kazakh and Russian) for all implemented screens. *Note:* in the MVP this is a Should item (MVP-15). The core purchase scenario is built first; localisation is applied to the screens implemented by Week 9. If time runs out, O4 is reported as a limitation, not as a failed Must item.
+
 
 ## 4. Scope
 
