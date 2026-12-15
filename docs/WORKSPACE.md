@@ -6,6 +6,21 @@ The team already works with branches, pull requests and numbered task IDs (`DIP-
 
 **Status of this document (2026-12-15).** Course work lives in a **new repository** (https://github.com/Zharrrkynn/food-coop-capstone); the diploma repository (https://github.com/Karakat177/food-coop-diploma) stays unchanged and serves as the baseline. Everything described as "current" exists now. Everything marked **(planned)** is a proposal that has not been applied and will be applied only if the lecturer requires it or the team decides to. Task IDs `DIP-1`…`DIP-17` (all completed) already appear in branches and commits; only the backlog for the course iteration (Step 3) is new, and it is kept as the table below.
 
+
+## Current status (checked 2026-12-15)
+
+| Item | State |
+|---|---|
+| Repository `Zharrrkynn/food-coop-capstone` | Created (public); documents uploaded in the first commit |
+| Task backlog | Done: 25 GitHub issues (#1–#25) with labels for priority, CLO and owner |
+| Branch protection on `main` | Done: ruleset `protect-main` (pull request required with 1 approval; deletion and force push blocked) |
+| Project board (To Do / In Progress / Review / Done) | In progress: GitHub Project created and filled from the issues |
+| Pull request with review | Pending: first pull request waits for a teammate's review |
+| Collaborators | Ibraim and Akbota to be added in Settings → Collaborators |
+| Contribution log | Starts with the first completed tasks |
+
+
+
 ## Step 1 — Repository structure and branching rules
 
 **Layout of the diploma repository (baseline `914ac60`, not modified)**: `README.md`, `.mailmap`, `.gitignore`, `docs/01…11`, `docs/prototype/`, `diagrams/source`, `diagrams/export`, `src/main/java`, `src/test/java`, `config/`.
