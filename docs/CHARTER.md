@@ -5,7 +5,7 @@
 | **Course** | CP 2026 Capstone Project (CLO1, CLO3) |
 | **Project** | Information System for Optimizing Collective Food Purchasing and Redistribution (FoodCoop KZ) |
 | **Group** | SE-2428 |
-| **Team** | Ibraim Karakat (representative), Zharkynay Mernibek, Akbota Ospanali |
+| **Team** | Ibraim Karakat, Zharkynay Mernibek, Akbota Ospanali |
 | **Supervisor** | Alibek Orynbek |
 | **Repository (course work)** | https://github.com/Zharrrkynn/food-coop-capstone |
 | **Baseline repository (diploma, unchanged)** | https://github.com/Karakat177/food-coop-diploma — commit `914ac60` |
